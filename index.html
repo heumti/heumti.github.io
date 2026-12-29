@@ -1,0 +1,247 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>박기흠 포트폴리오 | AI 서비스 개발자</title>
+<meta name="description" content="AI의 답을 코드로 한 번 더 확인하는 AI 서비스 개발자 박기흠의 포트폴리오입니다.">
+<meta property="og:title" content="박기흠 포트폴리오 | AI 서비스 개발자">
+<meta property="og:description" content="AI의 답을 코드로 한 번 더 확인합니다. NEXT, 따릉이 헛걸음 줄이기, 어딧세이">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://heumti.github.io/">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%231b2340'/%3E%3Cpath d='M7 17l6 6L26 9' fill='none' stroke='%23b4f0c8' stroke-width='5'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+KR:wght@400;500;700&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="intro">
+  <div class="wrap">
+    <nav class="top" aria-label="주요 메뉴">
+      <a href="#top">박기흠</a>
+      <a href="#next">NEXT</a>
+      <a href="#ringring">따릉이</a>
+      <a href="#odysay">어딧세이</a>
+      <a href="#way">일하는 방식</a>
+    </nav>
+    <h1 id="top">AI의 답을 코드로 한 번 더 확인하는<br>AI 서비스 개발자 박기흠입니다</h1>
+    <div class="check">
+      <ul>
+        <li><mark class="good">삼성전자 2024년 매출은 300조원이다.</mark><span><b>근거 있음</b> 공시와 맞습니다</span></li>
+        <li><mark class="bad">삼성전자 2024년 영업이익은 50조원이다.</mark><span><b>어긋남</b> 공시와 다릅니다</span></li>
+        <li><mark class="skip">곧 두 배 간다.</mark><span><b>판단 제외</b> 전망은 확인할 수 없습니다</span></li>
+      </ul>
+      <p>제가 만든 ‘주식 판단 훈련’에 예시 글을 넣었을 때의 판정입니다. AI가 문장을 나누고, 코드가 공시와 대조합니다.</p>
+    </div>
+    <div class="about">
+      <p>생성형 AI를 쓰는 웹 서비스 4개를 화면부터 API, DB, 테스트까지 만들어 팀 포털에 배포했습니다. 점수와 등급은 코드가 계산하고, AI가 낸 결과는 코드로 한 번 더 확인하도록 설계합니다. 수요 예측 모델을 학습해 서비스에 연결한 경험도 있습니다.</p>
+      <div class="contact">
+        <a href="mailto:sonic3355@naver.com">이메일 보내기</a>
+        <a href="https://github.com/heumti">GitHub</a>
+        <a href="portfolio.pdf">PDF로 보기</a>
+      </div>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+<section class="project" id="next">
+  <div class="head">
+    <div>
+      <h2>NEXT 통합 AI 서비스 포털</h2>
+      <p>여러 AI 서비스를 한 번의 로그인으로 쓰는 웹 포털입니다. 이 가운데 4개 서비스를 맡았습니다.</p>
+    </div>
+    <dl class="facts">
+      <dt>기간</dt><dd>2026년 12월 3일 ~ 24일</dd>
+      <dt>형태</dt><dd>팀 프로젝트</dd>
+      <dt>링크</dt><dd><a href="https://next-rxy4.onrender.com">서비스</a><a href="https://github.com/heumti/next">코드</a></dd>
+    </dl>
+  </div>
+  <p class="tip">서비스는 회원가입 후 쓸 수 있습니다. 서버가 쉬고 있으면 첫 화면이 뜨기까지 1분쯤 걸릴 수 있습니다.</p>
+
+  <h3>맡은 서비스</h3>
+  <ul class="duties">
+    <li><b>주식 판단 훈련</b><span>받은 주식 정보를 주장별로 나눠 공시와 주가에 대조하고, 과거 사례로 판단을 연습합니다. DART와 공공데이터 연동, 차트, 캡처 인식, 모의 매매를 구현했습니다.</span></li>
+    <li><b>기술 면접 코치</b><span>답변을 채점표로 평가하고 빠진 내용을 꼬리질문으로 묻습니다. 근거 문장 확인, 약점 집계, 우선 출제를 구현했습니다.</span></li>
+    <li><b>역량 게임 연습장</b><span>인지 게임 6종과 결과 해설을 제공합니다. 서버 채점, 자동 난이도, 리더보드, 오답 다시 풀기를 구현했습니다.</span></li>
+    <li><b>오늘의 쉼표</b><span>운세, 타로, 성향테스트를 보고 화분을 키웁니다. 같은 입력에 같은 결과가 나오는 점수 계산, 기록 달력, 보상을 구현했습니다.</span></li>
+  </ul>
+
+  <p class="note">배포된 서비스에 예시 내용을 넣어 찍은 화면입니다. 누르면 크게 볼 수 있습니다.</p>
+  <div class="shots">
+    <figure><a href="images/next-stock.webp"><img src="images/next-stock.webp" width="935" height="770" alt="주식 판단 훈련에서 예시 글의 숫자를 공시와 대조한 결과"></a><figcaption>주식 판단 훈련. 받은 글의 숫자를 공시와 대조해 맞는 것과 다른 것을 나눕니다.</figcaption></figure>
+    <figure><a href="images/next-interview.webp"><img src="images/next-interview.webp" width="935" height="760" alt="기술 면접 코치가 답변을 62점으로 채점한 결과"></a><figcaption>기술 면접 코치. 채점표 항목마다 답변에서 찾은 근거 문장을 함께 보여 줍니다.</figcaption></figure>
+    <figure><a href="images/next-games.webp"><img src="images/next-games.webp" width="935" height="584" loading="lazy" alt="역량 게임 연습장의 게임 6종 목록"></a><figcaption>역량 게임 연습장의 게임 6종</figcaption></figure>
+    <figure><a href="images/next-tarot.webp"><img src="images/next-tarot.webp" width="935" height="726" loading="lazy" alt="오늘의 쉼표에서 타로 카드 세 장을 풀이한 결과"></a><figcaption>오늘의 쉼표. 고른 순서대로 지금, 조언, 흐름을 풀이합니다.</figcaption></figure>
+  </div>
+
+  <h3>판정은 코드가, 설명은 AI가</h3>
+  <p class="body">AI는 같은 질문에도 다른 답을 하고, 없는 내용을 지어낼 수 있습니다. 그래서 AI는 문장을 나누고 근거를 찾고 설명하는 일을 맡고, 점수와 등급은 코드가 계산합니다. 예를 들어 면접 코치는 AI가 든 근거 문장이 실제 답변에 없으면 그 항목을 인정하지 않습니다.</p>
+  <p class="body">자동 테스트는 AI를 호출하지 않고 정해 둔 응답으로 돌려, 늘 같은 결과를 확인합니다. 백엔드 테스트 함수 474개와 브라우저 테스트 81개를 만들었고, 팀 저장소에 제 브랜치를 56번 병합했습니다.</p>
+
+  <h3>문제 해결</h3>
+  <article class="case">
+    <h4>일부만 확인한 정보를 ‘일치’로 판정</h4>
+    <dl>
+      <dt><mark class="bad">문제</mark></dt><dd>"매출 300조, 영업이익 50조"처럼 숫자가 둘이면 매출만 대조하고 문장 전체를 ‘일치’로 표시했습니다. 배포된 서비스를 점검하다 발견했습니다.</dd>
+      <dt><mark class="good">해결</mark></dt><dd>AI 지시문에 "주장 하나에 숫자 하나" 규칙을 넣고, AI가 어겨도 코드가 대조하지 못한 숫자를 찾아 ‘맥락 누락’으로 표시하게 했습니다.</dd>
+      <dt>배운 점</dt><dd>프롬프트는 지켜지지 않을 수 있으므로 코드로 한 번 더 막아야 합니다.</dd>
+    </dl>
+  </article>
+  <article class="case">
+    <h4>AI 해설의 과장된 평가</h4>
+    <dl>
+      <dt><mark class="bad">문제</mark></dt><dd>정답률 79%를 "높은 정확도"로, 43%인 유형을 강점으로 설명했고 "인내심" 같은 성격 평가도 했습니다.</dd>
+      <dt><mark class="good">해결</mark></dt><dd>규칙 문장만으로는 계속 어겨서, 정확도를 부르는 말과 강점 후보를 코드가 정해 AI에 넘기도록 바꾸고 경계값 테스트를 추가했습니다.</dd>
+    </dl>
+  </article>
+  <article class="case">
+    <h4>다시 배포하면 기록이 사라질 수 있는 구조</h4>
+    <dl>
+      <dt><mark class="bad">문제</mark></dt><dd>게임 기록을 서버 안의 파일에 저장해 재배포 때 사라질 수 있었습니다. 기록 시각이 한국에서 9시간 이르게 보이는 문제도 있었습니다.</dd>
+      <dt><mark class="good">해결</mark></dt><dd>배포 환경에서는 포털과 같은 PostgreSQL에 저장하고, 끊긴 연결을 다시 맺게 했습니다. 시각에는 시간대를 붙였습니다.</dd>
+    </dl>
+  </article>
+</section>
+
+<section class="project" id="ringring">
+  <div class="head">
+    <div>
+      <h2>따릉이 출퇴근 헛걸음 줄이기</h2>
+      <p>"내일 출근 때 빌릴 자전거가 있을까?"를 날짜와 날씨별로 알려 주는 예측 서비스입니다. 서울 대여소 60곳의 출퇴근 시간대를 다룹니다.</p>
+    </div>
+    <dl class="facts">
+      <dt>기간</dt><dd>2026년 11월 2일 ~ 12월 1일</dd>
+      <dt>형태</dt><dd>4인 팀 프로젝트</dd>
+      <dt>링크</dt><dd><a href="https://ringring-ddareungi.streamlit.app">서비스</a><a href="https://github.com/heumti/ringring">코드</a><a href="https://github.com/heumti/ringring/blob/main/docs/DECISIONS.md">결정 기록</a></dd>
+    </dl>
+  </div>
+  <p class="tip">날짜 예측은 2026년 12월 30일까지 제공합니다. 이후에는 아래 화면을 참고해 주세요. 앱이 잠들어 있으면 깨우기 버튼을 누르고 1~2분 기다리면 열립니다.</p>
+
+  <h3>맡은 일</h3>
+  <ul class="duties">
+    <li><b>데이터 전처리</b><span>2021~2025년 이용 기록을 정리하고, 역세권, 업무지구, 주거지에서 20곳씩 대여소 60곳을 골랐습니다.</span></li>
+    <li><b>날짜 예측 모델</b><span>작년 같은 시기 기록, 날씨, 달력으로 하루치 대여와 반납을 예측했습니다. LightGBM, XGBoost, GRU를 비교했습니다.</span></li>
+    <li><b>외부 API 연동</b><span>기상청 단기예보와 중기예보를 모델 입력으로 바꾸고, 카카오 주소 검색을 연결했습니다.</span></li>
+    <li><b>앱 기능 개선</b><span>화면을 쓰기 쉽게 다듬고, 재배치 담당자용 기능과 사용 설명서를 만들었습니다.</span></li>
+  </ul>
+
+  <h3>팀 결과</h3>
+  <p class="body">2025년 테스트에서 대여 예측은 시간당 평균 1.44대 빗나갔습니다. 작년 평균을 그대로 쓰는 방법(1.82대)보다 오차가 약 21% 작습니다. 실제 헛걸음은 10번 중 약 7번을 미리 경고했습니다.</p>
+  <p class="body">학습(2022~2023년), 검증(2024년), 테스트(2025년)를 시간 순서대로 나눴고, 테스트는 설정을 모두 정한 뒤 한 번만 평가했습니다.</p>
+
+  <div class="shots">
+    <figure><a href="images/ringring-map.webp"><img src="images/ringring-map.webp" loading="lazy" width="1280" height="756" alt="대여소별 자전거 부족과 거치대 상태를 색으로 표시한 지도"></a><figcaption>2026년 12월 29일 출근 시간 예측. 60곳 중 자전거 부족 12곳, 거치대 거의 참 39곳입니다.</figcaption></figure>
+    <figure><a href="images/ringring-graph.webp"><img src="images/ringring-graph.webp" loading="lazy" width="1280" height="756" alt="시간대별 예측 대여와 반납 그래프"></a><figcaption>60곳을 합친 시간대별 예측. 오전 8시와 오후 6시에 이용이 몰립니다.</figcaption></figure>
+  </div>
+
+  <h3>문제 해결</h3>
+  <article class="case">
+    <h4>보기 좋은 기준보다 맞는 기준</h4>
+    <dl>
+      <dt><mark class="bad">문제</mark></dt><dd>AI가 제안한 새 기준(상위 10% 재고)을 넣자 "거치대 포화" 표시가 크게 줄어 화면은 깔끔해졌습니다. 하지만 맞는 기준인지는 확인하지 않은 상태였습니다.</dd>
+      <dt>확인</dt><dd>2025년 실제 재고와 비교하니 실제 포화의 81~90%를 놓쳤습니다. 정확도 점수(F1, 1에 가까울수록 좋음)도 출근 시간 기준 0.77에서 0.24로 떨어졌습니다.</dd>
+      <dt><mark class="good">해결</mark></dt><dd>원래 기준으로 되돌리고, 오해를 부르던 "반납 불가" 문구를 "거치대 거의 참"으로 바꿨습니다.</dd>
+    </dl>
+  </article>
+  <article class="case">
+    <h4>학습 자료에 섞인 미래 정보</h4>
+    <dl>
+      <dt><mark class="bad">문제</mark></dt><dd>AI가 작성한 보정 코드가 전체 기간으로 비율을 계산해, 학습 자료에 검증 기간의 정보가 섞였습니다. 다른 AI 도구로 교차 검토하다 발견했습니다.</dd>
+      <dt><mark class="good">해결</mark></dt><dd>작은 가상 데이터로 문제를 재현한 뒤, 학습 기간 자료로만 계산하도록 고치고 다시 학습했습니다.</dd>
+      <dt>결과</dt><dd>검증 오차 변화는 대여 0%, 반납 +0.33%로 작아 기존 결론을 유지했습니다. 같은 문제를 잡는 검사도 추가했습니다.</dd>
+    </dl>
+  </article>
+
+  <h3>한계</h3>
+  <p class="body">남은 자전거 수는 실시간 값이 아니라 추정치입니다. 2025년 기록을 기준으로 해서, 날짜 예측을 계속 쓰려면 2026년 기록으로 갱신해야 합니다.</p>
+</section>
+
+<section class="project" id="odysay">
+  <div class="head">
+    <div>
+      <h2>어딧세이</h2>
+      <p>여행지를 지도에서 찾고, 다녀온 장소와 이야기를 나누는 Flask 웹 서비스입니다.</p>
+    </div>
+    <dl class="facts">
+      <dt>기간</dt><dd>2026년 9월 21일 ~ 10월 14일</dd>
+      <dt>형태</dt><dd>4인 팀 프로젝트</dd>
+      <dt>링크</dt><dd><a href="https://github.com/heumti/web_project">코드</a></dd>
+    </dl>
+  </div>
+
+  <h3>맡은 일</h3>
+  <ul class="duties">
+    <li><b>회원</b><span>회원가입, 로그인, 프로필과 비밀번호 변경, 탈퇴</span></li>
+    <li><b>관리자와 신고</b><span>콘텐츠 숨김, 복구, 수정, 처리 기록, 신고 접수와 처리</span></li>
+    <li><b>1:1 문의와 지도 첫 화면</b><span>문의 작성과 관리자 답변, 로그인과 회원가입으로 이어지는 시작 화면</span></li>
+    <li><b>팀 코드 병합</b><span>팀 저장소의 PR 83개를 모두 병합하고, 팀원 코드와 겹친 부분의 충돌을 해결했습니다.</span></li>
+  </ul>
+
+  <p class="note">화면의 회원과 글은 캡처용 예시 데이터입니다.</p>
+  <div class="shots">
+    <figure class="wide"><a href="images/odysay-map.webp"><img src="images/odysay-map.webp" width="1280" height="714" loading="lazy" alt="세계 지도에 여행지가 표시되고 왼쪽에 로그인 카드가 있는 첫 화면"></a><figcaption>지도 첫 화면. 여행지를 둘러보다 바로 로그인하거나 가입할 수 있습니다.</figcaption></figure>
+    <figure><a href="images/odysay-report.webp"><img src="images/odysay-report.webp" width="1145" height="939" loading="lazy" alt="관리자가 신고 내용을 확인하고 처리 결과를 적는 화면"></a><figcaption>신고 관리. 신고 당시 내용을 확인하고 처리 결과와 사유를 남깁니다.</figcaption></figure>
+    <figure><a href="images/odysay-inquiry.webp"><img src="images/odysay-inquiry.webp" width="1280" height="708" loading="lazy" alt="회원의 문의와 관리자 답변이 보이는 화면"></a><figcaption>1:1 문의. 작성자와 관리자만 볼 수 있습니다.</figcaption></figure>
+  </div>
+
+  <h3>실패하던 테스트에서 찾은 버그</h3>
+  <p class="body">프로젝트가 끝난 뒤 다시 점검하니 Python 테스트 46개를 돌렸을 때 실패와 오류가 24건 나왔습니다. 원인을 나누어 실제 버그와 오래된 테스트를 구분했습니다.</p>
+  <div class="scroll"><table>
+    <thead><tr><th>원인</th><th class="n">건수</th><th>조치</th></tr></thead>
+    <tbody>
+      <tr><td>제가 진행한 병합에서 양쪽 코드가 겹쳐 프로필 수정 화면이 열리지 않음</td><td class="n">2</td><td>병합 전 정상 화면으로 복구</td></tr>
+      <tr><td>관리자가 숨긴 댓글까지 작성자가 삭제할 수 있음</td><td class="n">3</td><td>빠진 보호 규칙 복구</td></tr>
+      <tr><td>바뀐 로그인 규칙과 주소를 테스트가 따라가지 못함</td><td class="n">19</td><td>테스트 수정</td></tr>
+    </tbody>
+  </table></div>
+  <article class="case" style="border-top:0">
+    <h4>고친 뒤 테스트 51개 모두 통과</h4>
+    <dl>
+      <dt>추가 발견</dt><dd>테스트가 없던 여행지 삭제에도 같은 보호가 빠져 있어 함께 막고, 새 테스트 5개를 더했습니다. <a href="https://github.com/heumti/web_project/compare/main...fix/profile-and-moderation">변경 내용 보기</a></dd>
+      <dt>배운 점</dt><dd>충돌 표시를 없앴다고 병합이 끝난 것은 아니었습니다. 병합한 뒤에는 전체 테스트를 돌리고 바뀐 화면을 직접 열어 봐야 합니다. 또 실패하는 테스트를 방치하면 진짜 버그가 그 사이에 묻힙니다.</dd>
+      <dt>AI 활용</dt><dd>원인 분석과 수정 코드 작성은 Claude Code와 함께 했습니다. 무엇을 어디까지 고칠지는 제가 정하고 결과를 확인했습니다.</dd>
+    </dl>
+  </article>
+</section>
+</main>
+
+<section class="way" id="way">
+  <div class="wrap cols">
+    <div>
+      <h2>AI와 일하는 방식</h2>
+      <p>NEXT에서는 AI가 빠르게 만든 코드가 다른 기능을 망가뜨리지 않도록 개발 절차 자체를 도구로 만들었습니다.</p>
+      <ol>
+        <li><b>설계 합의.</b> 입력과 출력, 화면 흐름, DB를 문서로 먼저 정합니다.</li>
+        <li><b>편집 범위 제한.</b> 서비스 브랜치에서는 그 서비스 파일만 고치도록 자동으로 막습니다. 비밀키 파일 접근도 차단합니다.</li>
+        <li><b>자동 검증.</b> 서비스 단독 검사와 전체 검사를 모두 통과해야 완료로 봅니다.</li>
+        <li><b>배포 확인.</b> 배포된 화면을 직접 써 보며 테스트가 놓친 문제를 찾습니다.</li>
+      </ol>
+      <p>세 프로젝트 모두 코드는 AI 도구와 함께 작성했습니다. 어떤 기능을 만들지 정하고, 설계를 검토하고, 결과를 확인하는 일은 제가 직접 했습니다.</p>
+    </div>
+    <div>
+      <h2>사용한 기술</h2>
+      <dl class="skills">
+        <dt>AI와 데이터</dt><dd>OpenAI API, LightGBM, XGBoost, TensorFlow/Keras(GRU), pandas</dd>
+        <dt>서버와 DB</dt><dd>Python, FastAPI, Flask, SQLAlchemy, PostgreSQL(Neon), SQLite</dd>
+        <dt>화면</dt><dd>React, Vite, Tailwind CSS, JavaScript, Jinja2, Streamlit</dd>
+        <dt>테스트와 배포</dt><dd>pytest, unittest, Playwright, Render, Streamlit Community Cloud</dd>
+        <dt>AI 도구</dt><dd>Claude Code</dd>
+      </dl>
+    </div>
+  </div>
+</section>
+
+<footer class="wrap">
+  <p>읽어 주셔서 감사합니다. 궁금한 점은 이메일로 연락해 주세요.</p>
+  <a href="mailto:sonic3355@naver.com">sonic3355@naver.com</a>
+</footer>
+
+<dialog id="viewer" aria-label="화면 크게 보기">
+  <img src="data:," alt="">
+  <div><p></p><form method="dialog"><button>닫기</button></form></div>
+</dialog>
+<script src="script.js"></script>
+</body>
+</html>
